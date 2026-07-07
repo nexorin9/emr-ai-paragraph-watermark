@@ -1,0 +1,49 @@
+case_id: case-05-emr-qa
+hospital_id: H-<EXAMPLE_HOSPITAL>
+department: 消化内科
+visit_id: V-<EXAMPLE_VISIT_05>
+admission_dummy: <EXAMPLE_ADMISSION_DATE>
+discharge_dummy: <EXAMPLE_DISCHARGE_DATE>
+paragraphs:
+- paragraph_id: c05-p01
+  source: human
+  agent_id: null
+  prompt_hash: null
+  created_at: <EXAMPLE_DAY>-01
+  author_role: 住院医师
+  text: 入院记录：主诉、现病史、既往史、个人史、家族史已逐项采集；查体记录完整。 范围：<EXAMPLE_PATIENT> / <EXAMPLE_ORDER_REF>
+- paragraph_id: c05-p02
+  source: ai
+  agent_id: agent-emr-qa-v1.0
+  prompt_hash: a4b5c6d7e8f9a0b1c2d3e4f5061728a4b5c6d7e8f9a0b1c2d3e4f5061728a4b5
+  created_at: <EXAMPLE_DAY>-01
+  author_role: 质控员复核
+  text: 本段以病历内涵质控为目标生成要点草稿，仅提示缺项 / 互斥 / 时间序，不输出诊疗建议。 范围：<EXAMPLE_PATIENT> / <EXAMPLE_ORDER_REF>
+- paragraph_id: c05-p03
+  source: ai
+  agent_id: agent-emr-qa-v1.0
+  prompt_hash: a4b5c6d7e8f9a0b1c2d3e4f5061728a4b5c6d7e8f9a0b1c2d3e4f5061728a4b5
+  created_at: <EXAMPLE_DAY>-02
+  author_role: 质控员复核
+  text: 针对 <EXAMPLE_PATIENT> 的病历内涵质控草稿已生成；具体缺项请质控员复核。
+- paragraph_id: c05-p04
+  source: human
+  agent_id: null
+  prompt_hash: null
+  created_at: <EXAMPLE_DAY>-03
+  author_role: 住院医师
+  text: 上级医师查房：诊断与鉴别诊断分析完整，治疗方案同意上级医师意见。 范围：<EXAMPLE_PATIENT> / <EXAMPLE_ORDER_REF>
+- paragraph_id: c05-p05
+  source: ai
+  agent_id: agent-emr-qa-v1.0
+  prompt_hash: a4b5c6d7e8f9a0b1c2d3e4f5061728a4b5c6d7e8f9a0b1c2d3e4f5061728a4b5
+  created_at: <EXAMPLE_DAY>-03
+  author_role: 质控员复核
+  text: 已对照本院病历内涵质控规则生成要点；具体缺项与互斥请质控员复核。 范围：<EXAMPLE_PATIENT> / <EXAMPLE_ORDER_REF>
+- paragraph_id: c05-p06
+  source: human
+  agent_id: null
+  prompt_hash: null
+  created_at: <EXAMPLE_DAY>-06
+  author_role: 住院医师
+  text: 出院前病历自查：入院记录、病程记录、上级医师查房、辅助检查报告单齐全。 范围：<EXAMPLE_PATIENT> / <EXAMPLE_ORDER_REF>

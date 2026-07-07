@@ -1,0 +1,58 @@
+# Prompt/Agent 注册中心种子
+#
+# 反拟真纪律：
+# - 训练数据截止月 仅占位（YYYY-MM），非真实发布事件
+# - prompt_hash 为 SM3 hex 占位（64 字符小写），由 SM3(prompt 文本原文) 计算
+#   本表中的占位 hash 在 Phase 2/3 由 prompt.yaml 实际生成；本种子仅用作格式与字段契约示例
+# - agent_id / prompt_version 命名沿用「岗位语义 + 版本号」惯例，避免与真实厂商重叠
+
+registry_version: 1
+generated_at: "2026-07-07T00:00:00Z"
+generated_by: "chaosforge-round-039-seed"
+
+agents:
+  - agent_id: "agent-rug-check-v1.7"
+    role: "合理用药审查"
+    department: "药学部 / 临床药学"
+    prompt_version: "1.7.0"
+    prompt_hash: "9f3c2e1a4b5d6f7081928374a5b6c7d8e9f0a1b2c3d4e5f60718293a4b5c6d7e"
+    training_cutoff_month: "2026-04"
+    model_family: "internal-qc-llm"
+    notes: "用于医嘱前置审方与药品相互作用提示；输出不含剂量建议，覆盖 <EXAMPLE_SCOPE> 场景"
+
+  - agent_id: "agent-antibiotic-v0.9"
+    role: "抗菌药物专项点评"
+    department: "感控科 / 医务科"
+    prompt_version: "0.9.3"
+    prompt_hash: "1a2b3c4d5e6f7081928374a5b6c7d8e9f0a1b2c3d4e5f60718293a4b5c6d7e8f"
+    training_cutoff_month: "2026-03"
+    model_family: "internal-qc-llm"
+    notes: "围术期预防用抗菌药物专项；输出仅供感控员复核，覆盖 <EXAMPLE_SCOPE> 场景"
+
+  - agent_id: "agent-nursing-decision-v1.2"
+    role: "护理记录辅助书写"
+    department: "护理部"
+    prompt_version: "1.2.1"
+    prompt_hash: "5e6f7081928374a5b6c7d8e9f0a1b2c3d4e5f6071829a4b5c6d7e8f9a0b1c2d3"
+    training_cutoff_month: "2026-05"
+    model_family: "internal-qc-llm"
+    notes: "用于一般护理记录与生命体征趋势小结；不含医嘱建议 范围：<EXAMPLE_PATIENT> / <EXAMPLE_ORDER_REF>"
+
+  - agent_id: "agent-discharge-summary-v0.6"
+    role: "出院小结草稿"
+    department: "病案室 / 临床"
+    prompt_version: "0.6.4"
+    prompt_hash: "c3d4e5f60718293a4b5c6d7e8f9a0b1c2d3e4f5061728a4b5c6d7e8f9a0b1c2d"
+    training_cutoff_month: "2026-02"
+    model_family: "internal-qc-llm"
+    notes: "草稿生成；主治医师最终签字前须逐条复核 范围：<EXAMPLE_PATIENT> / <EXAMPLE_ORDER_REF>"
+
+  - agent_id: "agent-emr-qa-v1.0"
+    role: "电子病历内涵质控"
+    department: "质控科 / 信息科"
+    prompt_version: "1.0.2"
+    prompt_hash: "a4b5c6d7e8f9a0b1c2d3e4f5061728a4b5c6d7e8f9a0b1c2d3e4f5061728a4b5"
+    training_cutoff_month: "2026-06"
+    model_family: "internal-qc-llm"
+    notes: "病历缺项 / 互斥 / 时间序提示；不输出诊疗建议 范围：<EXAMPLE_PATIENT> / <EXAMPLE_ORDER_REF>"
+

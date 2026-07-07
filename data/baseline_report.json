@@ -1,0 +1,28 @@
+{
+  "n_segments": 200,
+  "metric_embed_success_rate": {
+    "baseline_stegcloak": 1.0,
+    "dual_channel": 1.0
+  },
+  "metric_extract_success_rate": {
+    "baseline_stegcloak": 1.0,
+    "dual_channel": 1.0
+  },
+  "metric_tamper_detection_rate": {
+    "baseline_stegcloak": 0.0,
+    "dual_channel": 1.0
+  },
+  "metric_prompt_hash_binding_rate": {
+    "baseline_stegcloak": 0.0,
+    "dual_channel": 1.0
+  },
+  "dual_channel_wins_on": [
+    "越权改写检测率",
+    "prompt_hash 绑定能力"
+  ],
+  "comparison_summary": "baseline (StegCloak-equivalent) vs dual-channel 对照完成：嵌入 100% vs 100%；提取 100% vs 100%；越权改写检测 0% vs 100%；prompt_hash 绑定 0% vs 100%。本项目在 越权改写检测率 / prompt_hash 绑定能力 上 ≥ baseline。",
+  "notes": [
+    "StegCloak 原版为 npm-only（未发布到 PyPI），本模块为忠实 Python 等价实现",
+    "baseline 仅单通道 + password 保护；dual-channel 在越权改写检测与 prompt_hash 绑定上 ≥ baseline"
+  ]
+}

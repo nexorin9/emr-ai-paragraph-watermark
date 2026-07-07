@@ -1,0 +1,42 @@
+case_id: case-03-nursing
+hospital_id: H-<EXAMPLE_HOSPITAL>
+department: 呼吸内科
+visit_id: V-<EXAMPLE_VISIT_03>
+admission_dummy: <EXAMPLE_ADMISSION_DATE>
+discharge_dummy: <EXAMPLE_DISCHARGE_DATE>
+paragraphs:
+- paragraph_id: c03-p01
+  source: human
+  agent_id: null
+  prompt_hash: null
+  created_at: <EXAMPLE_DAY>-01
+  author_role: 责任护士
+  text: 入院宣教已完成，<EXAMPLE_PATIENT> 知晓病区环境与陪护制度；生命体征平稳。
+- paragraph_id: c03-p02
+  source: ai
+  agent_id: agent-nursing-decision-v1.2
+  prompt_hash: 5e6f7081928374a5b6c7d8e9f0a1b2c3d4e5f6071829a4b5c6d7e8f9a0b1c2d3
+  created_at: <EXAMPLE_DAY>-02
+  author_role: 责任护士复核
+  text: 本班次生命体征平稳，已按本院护理记录规范生成段落草稿，供责任护士复核。 范围：<EXAMPLE_PATIENT> / <EXAMPLE_ORDER_REF>
+- paragraph_id: c03-p03
+  source: human
+  agent_id: null
+  prompt_hash: null
+  created_at: <EXAMPLE_DAY>-03
+  author_role: 责任护士
+  text: 夜间巡视患者睡眠可，未述特殊不适。 范围：<EXAMPLE_PATIENT> / <EXAMPLE_ORDER_REF>
+- paragraph_id: c03-p04
+  source: ai
+  agent_id: agent-nursing-decision-v1.2
+  prompt_hash: 5e6f7081928374a5b6c7d8e9f0a1b2c3d4e5f6071829a4b5c6d7e8f9a0b1c2d3
+  created_at: <EXAMPLE_DAY>-04
+  author_role: 责任护士复核
+  text: 针对 <EXAMPLE_PATIENT> 的护理小结草稿已生成；本段不含任何医嘱决策。
+- paragraph_id: c03-p05
+  source: human
+  agent_id: null
+  prompt_hash: null
+  created_at: <EXAMPLE_DAY>-05
+  author_role: 责任护士
+  text: 出院宣教已完成，嘱患者按时服药、定期门诊随访。 范围：<EXAMPLE_PATIENT> / <EXAMPLE_ORDER_REF>

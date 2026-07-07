@@ -1,0 +1,362 @@
+[
+  {
+    "tamper_mode": "modify_body",
+    "target_index": 0,
+    "expected_bad_index": 0,
+    "actual_bad_index": 0,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 0 chain_hash 不匹配：stored=235fc1bad5cb... expected=da176e24875e..."
+  },
+  {
+    "tamper_mode": "modify_body",
+    "target_index": 1,
+    "expected_bad_index": 1,
+    "actual_bad_index": 1,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 1 chain_hash 不匹配：stored=a76a8a5cf97a... expected=6d909017f79f..."
+  },
+  {
+    "tamper_mode": "modify_body",
+    "target_index": 5,
+    "expected_bad_index": 5,
+    "actual_bad_index": 5,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 5 chain_hash 不匹配：stored=70324b21840d... expected=626c9476cf76..."
+  },
+  {
+    "tamper_mode": "modify_body",
+    "target_index": 10,
+    "expected_bad_index": 10,
+    "actual_bad_index": 10,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 10 chain_hash 不匹配：stored=809ce2d1a037... expected=c7d2bfa4122a..."
+  },
+  {
+    "tamper_mode": "modify_body",
+    "target_index": 19,
+    "expected_bad_index": 19,
+    "actual_bad_index": 19,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 19 chain_hash 不匹配：stored=5788400ce30f... expected=15229033b83a..."
+  },
+  {
+    "tamper_mode": "modify_body",
+    "target_index": 13,
+    "expected_bad_index": 13,
+    "actual_bad_index": 13,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 13 chain_hash 不匹配：stored=26d6f9e706cb... expected=a3c3aa4296e8..."
+  },
+  {
+    "tamper_mode": "modify_body",
+    "target_index": 12,
+    "expected_bad_index": 12,
+    "actual_bad_index": 12,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 12 chain_hash 不匹配：stored=4ad15df4d087... expected=1d55070f4845..."
+  },
+  {
+    "tamper_mode": "modify_body",
+    "target_index": 7,
+    "expected_bad_index": 7,
+    "actual_bad_index": 7,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 7 chain_hash 不匹配：stored=53adab0c4801... expected=5c9a2d33c790..."
+  },
+  {
+    "tamper_mode": "modify_body",
+    "target_index": 1,
+    "expected_bad_index": 1,
+    "actual_bad_index": 1,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 1 chain_hash 不匹配：stored=a76a8a5cf97a... expected=6d909017f79f..."
+  },
+  {
+    "tamper_mode": "modify_body",
+    "target_index": 3,
+    "expected_bad_index": 3,
+    "actual_bad_index": 3,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 3 chain_hash 不匹配：stored=34e24e3b54b4... expected=7ac57359893d..."
+  },
+  {
+    "tamper_mode": "replace_chain_hash",
+    "target_index": 0,
+    "expected_bad_index": 0,
+    "actual_bad_index": 0,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 0 chain_hash 不匹配：stored=f1e6d2325d6e... expected=81e6d2325d6e..."
+  },
+  {
+    "tamper_mode": "replace_chain_hash",
+    "target_index": 1,
+    "expected_bad_index": 1,
+    "actual_bad_index": 1,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 1 chain_hash 不匹配：stored=f76a8a5cf97a... expected=a76a8a5cf97a..."
+  },
+  {
+    "tamper_mode": "replace_chain_hash",
+    "target_index": 5,
+    "expected_bad_index": 5,
+    "actual_bad_index": 5,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 5 chain_hash 不匹配：stored=f0324b21840d... expected=70324b21840d..."
+  },
+  {
+    "tamper_mode": "replace_chain_hash",
+    "target_index": 10,
+    "expected_bad_index": 10,
+    "actual_bad_index": 10,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 10 chain_hash 不匹配：stored=f09ce2d1a037... expected=809ce2d1a037..."
+  },
+  {
+    "tamper_mode": "replace_chain_hash",
+    "target_index": 19,
+    "expected_bad_index": 19,
+    "actual_bad_index": 19,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 19 chain_hash 不匹配：stored=f788400ce30f... expected=5788400ce30f..."
+  },
+  {
+    "tamper_mode": "replace_chain_hash",
+    "target_index": 3,
+    "expected_bad_index": 3,
+    "actual_bad_index": 3,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 3 chain_hash 不匹配：stored=f4e24e3b54b4... expected=34e24e3b54b4..."
+  },
+  {
+    "tamper_mode": "replace_chain_hash",
+    "target_index": 0,
+    "expected_bad_index": 0,
+    "actual_bad_index": 0,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 0 chain_hash 不匹配：stored=f1e6d2325d6e... expected=81e6d2325d6e..."
+  },
+  {
+    "tamper_mode": "replace_chain_hash",
+    "target_index": 4,
+    "expected_bad_index": 4,
+    "actual_bad_index": 4,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 4 chain_hash 不匹配：stored=f9cfc589a196... expected=a9cfc589a196..."
+  },
+  {
+    "tamper_mode": "replace_chain_hash",
+    "target_index": 14,
+    "expected_bad_index": 14,
+    "actual_bad_index": 14,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 14 chain_hash 不匹配：stored=f508bf5f6d58... expected=7508bf5f6d58..."
+  },
+  {
+    "tamper_mode": "replace_chain_hash",
+    "target_index": 0,
+    "expected_bad_index": 0,
+    "actual_bad_index": 0,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 0 chain_hash 不匹配：stored=f1e6d2325d6e... expected=81e6d2325d6e..."
+  },
+  {
+    "tamper_mode": "delete_line",
+    "target_index": 0,
+    "expected_bad_index": 0,
+    "actual_bad_index": 0,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 0 chain_hash 不匹配：stored=a76a8a5cf97a... expected=b03ad9b59022..."
+  },
+  {
+    "tamper_mode": "delete_line",
+    "target_index": 1,
+    "expected_bad_index": 1,
+    "actual_bad_index": 1,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 1 chain_hash 不匹配：stored=af097bc367ab... expected=29fc26f9ef2f..."
+  },
+  {
+    "tamper_mode": "delete_line",
+    "target_index": 5,
+    "expected_bad_index": 5,
+    "actual_bad_index": 5,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 5 chain_hash 不匹配：stored=9d8b0d8b37c4... expected=c85a23e8ea2e..."
+  },
+  {
+    "tamper_mode": "delete_line",
+    "target_index": 10,
+    "expected_bad_index": 10,
+    "actual_bad_index": 10,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 10 chain_hash 不匹配：stored=187255c2d5a0... expected=ce03188eccbf..."
+  },
+  {
+    "tamper_mode": "delete_line",
+    "target_index": 1,
+    "expected_bad_index": 1,
+    "actual_bad_index": 1,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 1 chain_hash 不匹配：stored=af097bc367ab... expected=29fc26f9ef2f..."
+  },
+  {
+    "tamper_mode": "delete_line",
+    "target_index": 17,
+    "expected_bad_index": 17,
+    "actual_bad_index": 17,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 17 chain_hash 不匹配：stored=e003d61b4e3c... expected=eee5c2feaaff..."
+  },
+  {
+    "tamper_mode": "delete_line",
+    "target_index": 9,
+    "expected_bad_index": 9,
+    "actual_bad_index": 9,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 9 chain_hash 不匹配：stored=40d0d9c7725b... expected=1b29b8cc4238..."
+  },
+  {
+    "tamper_mode": "delete_line",
+    "target_index": 15,
+    "expected_bad_index": 15,
+    "actual_bad_index": 15,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 15 chain_hash 不匹配：stored=c94c139e36fc... expected=0fa4ba2d547d..."
+  },
+  {
+    "tamper_mode": "delete_line",
+    "target_index": 5,
+    "expected_bad_index": 5,
+    "actual_bad_index": 5,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 5 chain_hash 不匹配：stored=de892917e231... expected=e62fa735d074..."
+  },
+  {
+    "tamper_mode": "delete_line",
+    "target_index": 16,
+    "expected_bad_index": 16,
+    "actual_bad_index": 16,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 16 chain_hash 不匹配：stored=88fdcd3c4444... expected=9d65b70af688..."
+  },
+  {
+    "tamper_mode": "swap_adjacent_lines",
+    "target_index": 0,
+    "expected_bad_index": 0,
+    "actual_bad_index": 0,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 0 chain_hash 不匹配：stored=47ada09ac919... expected=68450a495ad4..."
+  },
+  {
+    "tamper_mode": "swap_adjacent_lines",
+    "target_index": 1,
+    "expected_bad_index": 1,
+    "actual_bad_index": 1,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 1 chain_hash 不匹配：stored=e391822fcca4... expected=5e4490eba204..."
+  },
+  {
+    "tamper_mode": "swap_adjacent_lines",
+    "target_index": 5,
+    "expected_bad_index": 5,
+    "actual_bad_index": 5,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 5 chain_hash 不匹配：stored=de892917e231... expected=e62fa735d074..."
+  },
+  {
+    "tamper_mode": "swap_adjacent_lines",
+    "target_index": 10,
+    "expected_bad_index": 10,
+    "actual_bad_index": 10,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 10 chain_hash 不匹配：stored=8e230d11198f... expected=ef3305a44ac4..."
+  },
+  {
+    "tamper_mode": "swap_adjacent_lines",
+    "target_index": 18,
+    "expected_bad_index": 18,
+    "actual_bad_index": 18,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 18 chain_hash 不匹配：stored=a78f9fd68d76... expected=d037be07efac..."
+  },
+  {
+    "tamper_mode": "swap_adjacent_lines",
+    "target_index": 9,
+    "expected_bad_index": 9,
+    "actual_bad_index": 9,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 9 chain_hash 不匹配：stored=5fc9c8deac40... expected=7a7a86df4058..."
+  },
+  {
+    "tamper_mode": "swap_adjacent_lines",
+    "target_index": 13,
+    "expected_bad_index": 13,
+    "actual_bad_index": 13,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 13 chain_hash 不匹配：stored=0f6611fb293c... expected=95cbfa966ec9..."
+  },
+  {
+    "tamper_mode": "swap_adjacent_lines",
+    "target_index": 0,
+    "expected_bad_index": 0,
+    "actual_bad_index": 0,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 0 chain_hash 不匹配：stored=47ada09ac919... expected=68450a495ad4..."
+  },
+  {
+    "tamper_mode": "swap_adjacent_lines",
+    "target_index": 13,
+    "expected_bad_index": 13,
+    "actual_bad_index": 13,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 13 chain_hash 不匹配：stored=0f6611fb293c... expected=95cbfa966ec9..."
+  },
+  {
+    "tamper_mode": "swap_adjacent_lines",
+    "target_index": 5,
+    "expected_bad_index": 5,
+    "actual_bad_index": 5,
+    "ok": true,
+    "verify_chain_ok": false,
+    "failure_reason": "line 5 chain_hash 不匹配：stored=de892917e231... expected=e62fa735d074..."
+  }
+]

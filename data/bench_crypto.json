@@ -1,0 +1,34 @@
+{
+  "sm3": {
+    "n": 200,
+    "mean_ms": 0.343347,
+    "p50_ms": 0.395542,
+    "p99_ms": 0.45718,
+    "throughput_ops_per_sec": 2912.508,
+    "vs_openssl_delta_pct": -90.125,
+    "vs_openssl_note": "本项目 mean_ms=0.3433 vs openssl mean_ms=3.4768"
+  },
+  "ed25519_sign": {
+    "n": 200,
+    "mean_ms": 0.145794,
+    "p50_ms": 0.145666,
+    "p99_ms": 0.167256,
+    "throughput_ops_per_sec": 6859.004,
+    "vs_openssl_delta_pct": -96.393,
+    "vs_openssl_note": "本项目 mean_ms=0.1458 vs openssl mean_ms=4.0420"
+  },
+  "ed25519_verify": {
+    "n": 200,
+    "mean_ms": 0.158972,
+    "p50_ms": 0.159437,
+    "p99_ms": 0.168967,
+    "throughput_ops_per_sec": 6290.405,
+    "vs_openssl_delta_pct": -96.027,
+    "vs_openssl_note": "本项目 mean_ms=0.1590 vs openssl mean_ms=4.0010"
+  },
+  "openssl_available": true,
+  "openssl_path": "/opt/homebrew/bin/openssl",
+  "sm3_cross_check_match": true,
+  "ed25519_cross_check_match": true,
+  "note": "基准运行 200 段；openssl 可用=True sm3_cross_check_match=True ed25519_cross_check_match=True"
+}

@@ -1,0 +1,49 @@
+case_id: case-01-rug-check
+hospital_id: H-<EXAMPLE_HOSPITAL>
+department: 心血管内科
+visit_id: V-<EXAMPLE_VISIT_01>
+admission_dummy: <EXAMPLE_ADMISSION_DATE>
+discharge_dummy: <EXAMPLE_DISCHARGE_DATE>
+paragraphs:
+- paragraph_id: c01-p01
+  source: human
+  agent_id: null
+  prompt_hash: null
+  created_at: <EXAMPLE_DAY>-01
+  author_role: 主治医师
+  text: 患者因 <EXAMPLE_COMPLAINT> 入院，既往有 <EXAMPLE_PMH> 病史。入科查体：体温、脉搏、呼吸、血压均在参考范围，心肺听诊无明显异常。
+- paragraph_id: c01-p02
+  source: human
+  agent_id: null
+  prompt_hash: null
+  created_at: <EXAMPLE_DAY>-02
+  author_role: 主治医师
+  text: 入院第 2 日完成 <EXAMPLE_LAB_ITEM> 与 <EXAMPLE_EXAM_ITEM>，回报未见明显异常，继续目前治疗方案。
+- paragraph_id: c01-p03
+  source: ai
+  agent_id: agent-rug-check-v1.7
+  prompt_hash: 9f3c2e1a4b5d6f7081928374a5b6c7d8e9f0a1b2c3d4e5f60718293a4b5c6d7e
+  created_at: <EXAMPLE_DAY>-02
+  author_role: 临床药师复核
+  text: 已对照本院合理用药规则对医嘱 <EXAMPLE_ORDER_REF> 进行要点提示草稿生成；具体剂量与频次调整请主管医师确认。
+- paragraph_id: c01-p04
+  source: ai
+  agent_id: agent-rug-check-v1.7
+  prompt_hash: 9f3c2e1a4b5d6f7081928374a5b6c7d8e9f0a1b2c3d4e5f60718293a4b5c6d7e
+  created_at: <EXAMPLE_DAY>-03
+  author_role: 临床药师复核
+  text: 本次医嘱条目逐条比对完成，未发现与既往过敏史直接冲突；提示医师在签字前再次核查 <EXAMPLE_ALLERGY> 字段。
+- paragraph_id: c01-p05
+  source: ai
+  agent_id: agent-rug-check-v1.7
+  prompt_hash: 9f3c2e1a4b5d6f7081928374a5b6c7d8e9f0a1b2c3d4e5f60718293a4b5c6d7e
+  created_at: <EXAMPLE_DAY>-03
+  author_role: 临床药师复核
+  text: 本次病程未触及 <EXAMPLE_DRUG_CLASS> 相关高警示药品；建议在长期医嘱说明栏增加随访监测要点。
+- paragraph_id: c01-p06
+  source: human
+  agent_id: null
+  prompt_hash: null
+  created_at: <EXAMPLE_DAY>-04
+  author_role: 主治医师
+  text: <EXAMPLE_PATIENT> 症状较入院时明显缓解，病情平稳，办理出院。

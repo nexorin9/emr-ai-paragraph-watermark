@@ -1,0 +1,42 @@
+case_id: case-02-antibiotic
+hospital_id: H-<EXAMPLE_HOSPITAL>
+department: 骨科
+visit_id: V-<EXAMPLE_VISIT_02>
+admission_dummy: <EXAMPLE_ADMISSION_DATE>
+discharge_dummy: <EXAMPLE_DISCHARGE_DATE>
+paragraphs:
+- paragraph_id: c02-p01
+  source: human
+  agent_id: null
+  prompt_hash: null
+  created_at: <EXAMPLE_DAY>-01
+  author_role: 主治医师
+  text: 患者因 <EXAMPLE_COMPLAINT> 拟行 <EXAMPLE_PROCEDURE>，术前检查未见明显手术禁忌。
+- paragraph_id: c02-p02
+  source: human
+  agent_id: null
+  prompt_hash: null
+  created_at: <EXAMPLE_DAY>-01
+  author_role: 手术医师
+  text: 今日在 <EXAMPLE_ANESTHESIA> 下完成 <EXAMPLE_PROCEDURE>，手术顺利，安返病房。
+- paragraph_id: c02-p03
+  source: ai
+  agent_id: agent-antibiotic-v0.9
+  prompt_hash: 1a2b3c4d5e6f7081928374a5b6c7d8e9f0a1b2c3d4e5f60718293a4b5c6d7e8f
+  created_at: <EXAMPLE_DAY>-02
+  author_role: 感控员复核
+  text: 针对 <EXAMPLE_PROCEDURE> 围术期抗菌药物方案，已生成要点草稿；具体品种请感控员复核。
+- paragraph_id: c02-p04
+  source: ai
+  agent_id: agent-antibiotic-v0.9
+  prompt_hash: 1a2b3c4d5e6f7081928374a5b6c7d8e9f0a1b2c3d4e5f60718293a4b5c6d7e8f
+  created_at: <EXAMPLE_DAY>-02
+  author_role: 感控员复核
+  text: <EXAMPLE_PATIENT> 围术期预防用药时长未超 24 小时；本段为感控专项点评草稿，不替代临床决策。
+- paragraph_id: c02-p05
+  source: human
+  agent_id: null
+  prompt_hash: null
+  created_at: <EXAMPLE_DAY>-04
+  author_role: 主治医师
+  text: 患者术后恢复良好，切口愈合可，无明显感染征象，办理出院并嘱门诊随访。 范围：<EXAMPLE_PATIENT> / <EXAMPLE_ORDER_REF>

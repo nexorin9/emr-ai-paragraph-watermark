@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "emr-ai-paragraph-watermark"
+version = "0.1.0"
+description = "病程 AI 段落级不可见水印（零宽字符 + 同义改写双通道）+ prompt/agent 哈希签名（SM3 + Ed25519）+ FHIR R4 适配 + OCR 打印扫描存活验证的 Python 离线 CLI 工具"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [
+    {name = "ChaosForge"}
+]
+keywords = ["emr", "watermark", "ai", "fhir", "drg", "质控", "电子病历"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Healthcare Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+
+dependencies = [
+    "cryptography>=41.0.0",   # Ed25519 签名
+    "gmssl>=3.2.2",           # 国密 SM3
+    "pytesseract>=0.3.10",    # OCR 打印扫描仿真
+    "Pillow>=10.0.0",         # 图像渲染与降级
+    "fhir.resources>=7.0.0",  # FHIR R4 DocumentReference
+    "hl7apy>=1.3.5",          # HL7 v2/v3 兼容（PoC 预留）
+    "typer>=0.9.0",           # CLI 入口
+    "pyyaml>=6.0",            # registry / 配置
+    "pydantic>=2.5.0",        # ParagraphMeta schema
+    "fastapi>=0.110.0",       # mock EMR 服务（PoC）
+    "uvicorn>=0.27.0",        # ASGI 服务器（手动跑 mock EMR）
+    "httpx>=0.27.0",          # FastAPI TestClient 后端
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-cov>=4.1.0",
+    "ruff>=0.1.0",
+    "mypy>=1.7.0",
+]
+
+[project.scripts]
+emr-watermark = "emr_ai_watermark.cli:app"
+emr-mock-server = "mock_emr.server:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["emr_ai_watermark*", "mock_emr*"]
+exclude = ["tests*", "data*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
+python_files = ["test_*.py"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"

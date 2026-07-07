@@ -1,0 +1,191 @@
+{
+  "generated_at": "2026-07-07T05:12:03.429120+00:00",
+  "scenario": "300 DPI standard degrade, passthrough",
+  "n_total": 20,
+  "n_survived": 20,
+  "survival_rate": 1.0,
+  "mvp_baseline": 0.8,
+  "mvp_passed": true,
+  "per_paragraph": [
+    {
+      "idx": 0,
+      "paragraph_id": "ocr-para-0000",
+      "fallback_path": "both",
+      "zwc_survived": true,
+      "ocr_engine": "passthrough",
+      "matched_ok": true,
+      "verdict": "YELLOW"
+    },
+    {
+      "idx": 1,
+      "paragraph_id": "ocr-para-0001",
+      "fallback_path": "both",
+      "zwc_survived": true,
+      "ocr_engine": "passthrough",
+      "matched_ok": true,
+      "verdict": "YELLOW"
+    },
+    {
+      "idx": 2,
+      "paragraph_id": "ocr-para-0002",
+      "fallback_path": "zwc_only",
+      "zwc_survived": true,
+      "ocr_engine": "passthrough",
+      "matched_ok": true,
+      "verdict": "YELLOW"
+    },
+    {
+      "idx": 3,
+      "paragraph_id": "ocr-para-0003",
+      "fallback_path": "both",
+      "zwc_survived": true,
+      "ocr_engine": "passthrough",
+      "matched_ok": true,
+      "verdict": "YELLOW"
+    },
+    {
+      "idx": 4,
+      "paragraph_id": "ocr-para-0004",
+      "fallback_path": "both",
+      "zwc_survived": true,
+      "ocr_engine": "passthrough",
+      "matched_ok": true,
+      "verdict": "YELLOW"
+    },
+    {
+      "idx": 5,
+      "paragraph_id": "ocr-para-0005",
+      "fallback_path": "both",
+      "zwc_survived": true,
+      "ocr_engine": "passthrough",
+      "matched_ok": true,
+      "verdict": "YELLOW"
+    },
+    {
+      "idx": 6,
+      "paragraph_id": "ocr-para-0006",
+      "fallback_path": "both",
+      "zwc_survived": true,
+      "ocr_engine": "passthrough",
+      "matched_ok": true,
+      "verdict": "YELLOW"
+    },
+    {
+      "idx": 7,
+      "paragraph_id": "ocr-para-0007",
+      "fallback_path": "both",
+      "zwc_survived": true,
+      "ocr_engine": "passthrough",
+      "matched_ok": true,
+      "verdict": "YELLOW"
+    },
+    {
+      "idx": 8,
+      "paragraph_id": "ocr-para-0008",
+      "fallback_path": "both",
+      "zwc_survived": true,
+      "ocr_engine": "passthrough",
+      "matched_ok": true,
+      "verdict": "YELLOW"
+    },
+    {
+      "idx": 9,
+      "paragraph_id": "ocr-para-0009",
+      "fallback_path": "zwc_only",
+      "zwc_survived": true,
+      "ocr_engine": "passthrough",
+      "matched_ok": true,
+      "verdict": "YELLOW"
+    },
+    {
+      "idx": 10,
+      "paragraph_id": "ocr-para-0010",
+      "fallback_path": "both",
+      "zwc_survived": true,
+      "ocr_engine": "passthrough",
+      "matched_ok": true,
+      "verdict": "YELLOW"
+    },
+    {
+      "idx": 11,
+      "paragraph_id": "ocr-para-0011",
+      "fallback_path": "both",
+      "zwc_survived": true,
+      "ocr_engine": "passthrough",
+      "matched_ok": true,
+      "verdict": "YELLOW"
+    },
+    {
+      "idx": 12,
+      "paragraph_id": "ocr-para-0012",
+      "fallback_path": "both",
+      "zwc_survived": true,
+      "ocr_engine": "passthrough",
+      "matched_ok": true,
+      "verdict": "YELLOW"
+    },
+    {
+      "idx": 13,
+      "paragraph_id": "ocr-para-0013",
+      "fallback_path": "both",
+      "zwc_survived": true,
+      "ocr_engine": "passthrough",
+      "matched_ok": true,
+      "verdict": "YELLOW"
+    },
+    {
+      "idx": 14,
+      "paragraph_id": "ocr-para-0014",
+      "fallback_path": "both",
+      "zwc_survived": true,
+      "ocr_engine": "passthrough",
+      "matched_ok": true,
+      "verdict": "YELLOW"
+    },
+    {
+      "idx": 15,
+      "paragraph_id": "ocr-para-0015",
+      "fallback_path": "both",
+      "zwc_survived": true,
+      "ocr_engine": "passthrough",
+      "matched_ok": true,
+      "verdict": "YELLOW"
+    },
+    {
+      "idx": 16,
+      "paragraph_id": "ocr-para-0016",
+      "fallback_path": "both",
+      "zwc_survived": true,
+      "ocr_engine": "passthrough",
+      "matched_ok": true,
+      "verdict": "YELLOW"
+    },
+    {
+      "idx": 17,
+      "paragraph_id": "ocr-para-0017",
+      "fallback_path": "both",
+      "zwc_survived": true,
+      "ocr_engine": "passthrough",
+      "matched_ok": true,
+      "verdict": "YELLOW"
+    },
+    {
+      "idx": 18,
+      "paragraph_id": "ocr-para-0018",
+      "fallback_path": "both",
+      "zwc_survived": true,
+      "ocr_engine": "passthrough",
+      "matched_ok": true,
+      "verdict": "YELLOW"
+    },
+    {
+      "idx": 19,
+      "paragraph_id": "ocr-para-0019",
+      "fallback_path": "both",
+      "zwc_survived": true,
+      "ocr_engine": "passthrough",
+      "matched_ok": true,
+      "verdict": "YELLOW"
+    }
+  ]
+}
